@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Seby Universe - Top Up</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span>SEBY</span> UNIVERSE
+  </div>
+
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#products">Produits</a>
+    <a href="#order">Commander</a>
+  </nav>
+</header>
+
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="badge">⚡ TOP UP RAPIDE & SÉCURISÉ</div>
+
+    <h1>
+      SEBY <span>UNIVERSE</span>
+    </h1>
+
+    <p>
+      Recharge tes jeux et services préférés facilement.
+      Choisis ton produit, ton pack et passe ta commande.
+    </p>
+
+    <a href="#products" class="hero-btn">
+      VOIR LES PRODUITS
+    </a>
+
+  </div>
+
+</section>
+
+
+<section class="products-section" id="products">
+
+  <div class="section-title">
+    <small>NOS SERVICES</small>
+    <h2>Choisis ton produit</h2>
+    <p>Sélectionne un service pour voir tous les packs disponibles.</p>
+  </div>
+
+  <div class="category-grid" id="categoryGrid"></div>
+
+</section>
+
+
+<section class="order-section" id="order">
+
+  <div class="section-title">
+    <small>COMMANDE</small>
+    <h2>Informations de commande</h2>
+  </div>
+
+  <div class="order-box">
+
+    <div class="selected-product">
+
+      <div>
+        <small>PRODUIT</small>
+        <h3 id="selectedProduct">Aucun produit sélectionné</h3>
+      </div>
+
+      <div>
+        <small>PACK</small>
+        <h3 id="selectedPack">Aucun pack sélectionné</h3>
+      </div>
+
+      <div>
+        <small>PRIX</small>
+        <h3 id="selectedPrice">0 GDES</h3>
+      </div>
+
+    </div>
+
+
+    <form id="orderForm">
+
+      <h3 class="form-title">👤 Informations du client</h3>
+
+      <div class="input-grid">
+
+        <div class="input-group">
+          <label>Nom complet *</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Ex: Sebastien Sylne"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Numéro WhatsApp *</label>
+          <input
+            type="tel"
+            id="customerPhone"
+            placeholder="+509..."
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="exemple@gmail.com"
+          >
+        </div>
+
+      </div>
+
+
+      <h3 class="form-title">🎮 Informations du compte</h3>
+
+      <div class="input-grid">
+
+        <div class="input-group">
+          <label>ID / UID du compte *</label>
+          <input
+            type="text"
+            id="accountId"
+            placeholder="Entre ton ID / UID"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Nom du compte</label>
+          <input
+            type="text"
+            id="accountName"
+            placeholder="Nom affiché dans le jeu"
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Serveur / Région</label>
+          <input
+            type="text"
+            id="server"
+            placeholder="Ex: Haiti / US / LATAM"
+          >
+        </div>
+
+      </div>
+
+
+      <div class="security-note">
+        🔐 <strong>Sécurité :</strong>
+        Ne partage jamais ton mot de passe. Pour une recharge,
+        nous avons seulement besoin des informations nécessaires
+        comme ton ID/UID.
+      </div>
+
+
+      <h3 class="form-title">💳 Paiement NatCash</h3>
+
+      <div class="payment-box">
+
+        <p>
+          Envoyer le paiement NatCash au :
+        </p>
+
+        <div class="natcash-number">
+          +509 40098873
+        </div>
+
+        <p class="payment-small">
+          Après le paiement, copie ton ID de transaction ci-dessous.
+        </p>
+
+        <div class="input-group">
+
+          <label>ID de transaction NatCash *</label>
+
+          <input
+            type="text"
+            id="transactionId"
+            placeholder="Ex: TXN123456789"
+            required
+          >
+
+        </div>
+
+      </div>
+
+
+      <div class="input-group">
+
+        <label>Message / Information supplémentaire</label>
+
+        <textarea
+          id="message"
+          rows="4"
+          placeholder="Ajoute une information si nécessaire..."
+        ></textarea>
+
+      </div>
+
+
+      <button type="submit" class="submit-btn">
+        📲 ENVOYER LA COMMANDE
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <div class="footer-logo">
+    SEBY <span>UNIVERSE</span>
+  </div>
+
+  <p>⚡ Rapide • 🔐 Sécurisé • ✅ Fiable</p>
+
+  <p>📍 Les Cayes, Haïti</p>
+
+  <p>
+   Only WhatsApp:
+    <strong>+509 37155313</strong>
+  </p>
+
+  <small>
+    Supported by Framez Edit
+  </small>
+
+</footer>
+
+
+<div class="pack-modal" id="packModal">
+
+  <div class="modal-content">
+
+    <button class="close-btn" onclick="closeModal()">×</button>
+
+    <div class="modal-title">
+      <small>PACKS DISPONIBLES</small>
+      <h2 id="modalProductName"></h2>
+    </div>
+
+    <div id="packList"></div>
+
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
